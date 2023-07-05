@@ -7,6 +7,9 @@ To install Zabbix, one need to choose the integrations related to it. To start w
 
 You can choose your OS and its version from there and it'll provide you the detailed step to install it on your machine. _Zabbix slack alerts only work with the latest zabbix version and that is not supported with CentOS7 for that purposes you need to upgrade your OS I've used Centos 9._
 
+![image](https://github.com/ranamansoorali/Zabbix/assets/50435115/977b8717-be97-4489-8b4c-b6e468825000)
+
+
 ## a. Install Zabbix repository
 Disable Zabbix packages provided by EPEL, if you have it installed. Edit file /etc/yum.repos.d/epel.repo and add the following statement.
 
