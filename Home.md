@@ -1,1 +1,2 @@
-Welcome to the Zabbix wiki!
+## Zabbix is an open-source network monitoring and management software that provides a centralized platform for monitoring the performance and availability of network resources, servers, applications, and services. It offers a wide range of features including monitoring, alerting, visualization, performance and capacity planning, fault management, and distributed monitoring. With Zabbix, users can monitor various devices and systems, both agent-based and agentless, and receive notifications and alerts based on predefined triggers and thresholds.
+
